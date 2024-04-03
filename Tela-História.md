@@ -1,0 +1,10 @@
+<div align="center">
+
+> ![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/95f80993-9f8d-4b0d-9942-b7cf4fec2745)
+
+</div>
+
+
+***
+
+Na tela de história, ela funciona de um jeito mas simples, por justamente só precisar conter a história, não era necessário colocar outros elementos, a não ser o Container e o Text, para deixar organizado o texto na tela.
