@@ -4,4 +4,8 @@
 
 </div>
 
+
+***
+
+
 A tela de personagens, contém os mesmo elementos da outra tela, o AppBar de nenhuma vem a mudar, a não ser pelo título delas, justamente para fazer com que o aplicativo fique dinâmico, com o diferencial existente nessa tela sendo o:
