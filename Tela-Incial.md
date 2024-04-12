@@ -10,8 +10,8 @@ Aqui temos a Tela Inicial do nosso aplicativo, sendo a primeira coisa que o usu�
 A sua imagem foi colocada no centro, pra dar um destaque à ela, sendo a capa do jogo, e abaixo de tudo isso tem um container com um text dentro dele, para a descrição inicial sobre o jogo.
 
 ***
-<div align="center>
+<div align="center">
 
->  ![Captura de tela 2024-04-12 112435](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/d337a53f-56c4-42df-b20f-7f3771e10ea2)
+>  ![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/e7a7b2c6-b53a-410d-a81e-fe147c38f268)
 
 </div>
