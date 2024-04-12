@@ -7,4 +7,4 @@
 
 ***
 
-Na tela de história, ela funciona de um jeito mas simples, por justamente só precisar conter a história, não era necessário colocar outros elementos, a não ser o Container e o Text, para deixar organizado o texto na tela.
+Na tela de história, ela funciona de um jeito mas simples, por justamente só precisar conter a história, não era necessário colocar outros elementos, a não ser o Container e o Text, para deixar organizado o texto na tela. Fazendo assim com que o texto ficasse contido dentro de um Container, o deixando mais organizado e esteticamente bonito.
