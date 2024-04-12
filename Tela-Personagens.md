@@ -8,7 +8,7 @@
 ***
 
 
-A tela de personagens, contém os mesmo elementos da outra tela, o AppBar de nenhuma vem a mudar, a não ser pelo título delas, justamente para fazer com que o aplicativo fique dinâmico, com o diferencial existente nessa tela sendo o: Carousel Slides
+A tela de personagens, contém os mesmo elementos da outra tela, o AppBar de nenhuma vem a mudar, a não ser pelo título delas, justamente para fazer com que o aplicativo fique dinâmico, com o diferencial existente nessa tela sendo o: Carousel Slides. Utilizando os mesmos conceitos de antes, os elementos são distribuídos na tela de forma com que se assemelhe aos demais, utilizando, além do App Bar, Container, Column, Text, Image. Armazendo a imagem e os textos em um Container, e o Column para configuração dos mesmos.
 
 # Carousel Slides
 Apresentação de Múltiplos Itens: A widget Carousel Slides pode exibir vários itens de uma vez no carrossel, tornando-a útil para mostrar lista de itens horizontais.
