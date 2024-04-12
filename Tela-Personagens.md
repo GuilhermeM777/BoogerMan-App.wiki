@@ -24,3 +24,11 @@ Suporte a Conteúdo Personalizado: Além de simplesmente exibir imagens ou texto
 Responsividade: O carrossel de slides pode ser responsivo, ajustando-se automaticamente ao tamanho da tela do dispositivo em que o aplicativo está sendo executado.
 
 Controle de Navegação: Você pode fornecer controles de navegação personalizados, como botões de seta ou pontos indicativos, para permitir que os usuários naveguem pelos slides de maneira mais precisa.
+
+***
+
+<div align="center">
+
+>  ![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/77f7ea7d-1a56-4515-a48c-e608d09b6003)
+
+</div>
