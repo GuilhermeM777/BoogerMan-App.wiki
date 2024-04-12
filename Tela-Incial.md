@@ -12,6 +12,6 @@ A sua imagem foi colocada no centro, pra dar um destaque à ela, sendo a capa do
 ***
 <div align="center>
 
->  ![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/cc164285-fc1a-4c77-a5ef-70dddcbe9c13)
+>  ![Captura de tela 2024-04-12 112435](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/d337a53f-56c4-42df-b20f-7f3771e10ea2)
 
 </div>
