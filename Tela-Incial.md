@@ -32,6 +32,10 @@ Aqui eu coloquei primeiramente um espaçamento que haveria nos botões com o **c
 
 Já aqui, comecei o código indicando o **ElevatedButton** assim fazendo com que tenha o botão, no qual foi encaminhado um **Navigator**, que justamente vai ligar minhas telas, e o caminho delas sendo o **MaterialPageRoute** que vai ter um *Builder* associado colocando a tela para qual o botão quer que vá, e fiz isso em todos os botões ligando com as telas: História, Personagens e Fases.
 
+![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/398fcab6-8043-450e-a492-7bbc3f81fe6f)
+
+Já para o texto que tem abaixo dos botões, só foi utilizado o *Container*, elemento que já estava presente no protótipo para armazenar e organizar o texto que ficaria dentro, no qual conta brevemente sobre o jogo para o usuário se situar do que está acontecendo, que foi definido com **child: const Text(** que vai criar o texto que seria contido dentro do *Container*
+
 ![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/be71d16c-2ef2-4452-9481-143713e70e43)
 
-Adicionei a capa do jogo logo abaixo da introdução, invertendo a ordem que estava no esboço principal da tela. 
+Adicionei a capa do jogo logo abaixo da introdução, invertendo a ordem que estava no esboço principal da tela. Sendo utilizado o **Image.network(** que foi o que melhor ficou no aplicativo, após colocar o link dele, só ajustei seu *Width* e *Height* e logo após novamente um **const Text(** para adição do texto falando que a imagem é a capa do jogo.
