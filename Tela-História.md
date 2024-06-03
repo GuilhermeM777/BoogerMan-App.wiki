@@ -16,3 +16,9 @@ Na tela de história, ela funciona de um jeito mas simples, por justamente só p
 >  ![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/bad3c6eb-3604-4e6f-b6f1-060af57d40d5)
 
 </div>
+
+##Tela Codificada
+
+![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/16ffa3c8-ec1a-4f61-8fe7-81aa88bdecb8)
+
+Foi assim que por enquanto ficou a tela de História, por enquanto foi a única que adicionei algum elemento sendo ele um *Container* para poder armazenar o texto que está dentro, o texto no qual está explicando a história base do jogo. Que foi utilizado novamente o **const Text(** para ser feito, única coisa que ainda não consegui fazer foi as bordas pretas que tem no protótipo, tirando isso, está em um resultado no qual está quase pronta, contendo todos os elementos previamente selecionados à essa tela.
