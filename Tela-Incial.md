@@ -15,3 +15,23 @@ A sua imagem foi colocada no centro, pra dar um destaque à ela, sendo a capa do
 >  ![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/e7a7b2c6-b53a-410d-a81e-fe147c38f268)
 
 </div>
+
+***
+
+## Versão Codificada
+
+![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/9fcf345d-fb8b-4df1-b456-ddeec6229ba5)
+
+Ainda não está na fase final, porém, optei por fazer com que essa tela inicial tivesse os caminhos de mais fácil acesso no seu centro, já que fica mais prático e intuitivo para os usuário, colocando a introdução mais abaixo para não ficar tanta coisa na sua parte central, para fazer os botões foi relativamente simples.
+
+![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/02e3eb61-b962-4b46-b95a-3162f3e92e1f)
+
+Aqui eu coloquei primeiramente um espaçamento que haveria nos botões com o **const SizedBox(height: 20)**, e para a programação dos botões foi junto com a navegação que foi usado esse código.
+
+![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/9a943842-2b24-4caa-b468-6906f32c8755)
+
+Já aqui, comecei o código indicando o **ElevatedButton** assim fazendo com que tenha o botão, no qual foi encaminhado um **Navigator**, que justamente vai ligar minhas telas, e o caminho delas sendo o **MaterialPageRoute** que vai ter um *Builder* associado colocando a tela para qual o botão quer que vá, e fiz isso em todos os botões ligando com as telas: História, Personagens e Fases.
+
+![image](https://github.com/GuilhermeM777/BoogerMan-App/assets/127865701/be71d16c-2ef2-4452-9481-143713e70e43)
+
+Adicionei a capa do jogo logo abaixo da introdução, invertendo a ordem que estava no esboço principal da tela. 
