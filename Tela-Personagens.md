@@ -53,6 +53,7 @@ O que eu fiz aqui foi fazer uma lista constante para personagem, contendo 3 camp
 - description: Descrição do personagem.
 
 ![image](https://github.com/user-attachments/assets/288130bf-54d1-4425-a9ad-e158c803fc31)
+
 (Demonstração dos campos)
 
 ![image](https://github.com/user-attachments/assets/45e214bd-5a91-4537-9f79-8e979000adfc)
@@ -68,8 +69,10 @@ O que eu fiz aqui foi fazer uma lista constante para personagem, contendo 3 camp
 
 ![image](https://github.com/user-attachments/assets/66e08888-74ab-4110-acd4-bbe5033dfd9e)
 ![image](https://github.com/user-attachments/assets/76a7bebd-6e82-45bf-8baf-70f2e9eb55e3)
+
 Cada item no carrossel é criado a partir de um personagem da lista. O map() transforma cada personagem em um widget usando Builder.
 - Imagem do Personagem: Mostra a imagem usando Image.asset() com altura fixa de 250 pixels.
 - Nome do Personagem: Exibe o nome em um texto estilizado com tamanho 20 e negrito.
 - Descrição: Mostra a descrição do personagem em um Text centralizado.
+
 Porém haveria de um problema, pois algumas descrições podem ser grandes, então foi adicionado o SingleChildScrollView para permitir que o conteúdo seja rolável, caso necessário, evitando overflow.
